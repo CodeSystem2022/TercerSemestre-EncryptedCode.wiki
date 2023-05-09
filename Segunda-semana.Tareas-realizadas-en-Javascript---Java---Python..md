@@ -20,6 +20,9 @@ try:
 except Exception as ex:
     print(ex)
 //Clase 1 .Excepciones.Python
+class NumerosIgualesException(Exception):
+	def __init__(self, mensaje):
+		self.message = mensaje
 
 
 //Tarea Asignada Andrea Llavel
