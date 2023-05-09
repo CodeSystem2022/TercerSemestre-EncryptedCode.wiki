@@ -28,13 +28,67 @@ public class TestAutoboxingUnboxing {
         System.out.println("entero2 = "+entero2);
     }
 }
-//Robereto Perez Bertoli realizo 2 tareas:
+//ForEach-Rocio Pulitta
+package domain;
+
+public class Persona {
+    private String nombre;
+
+    public Persona(String nombre) {
+        this.nombre = nombre;
+    }
+
+    
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    @Override
+    public String toString() {
+        return "Persona{" + "nombre=" + nombre + '}';
+    }
+    
+        
+}
+//Modificadores de Acceso- Rocio Pulitta.
+
+
+
+//Roberto Perez Bertoli realizo 2 tareas:
 Clase 4.Python.
 import psycopg2
 
 try:
     connection=psycopg2.connect(
-        host = 'localhost',
+   package domain;
+
+public class Persona {
+    private String nombre;
+
+    public Persona(String nombre) {
+        this.nombre = nombre;
+    }
+
+    
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    @Override
+    public String toString() {
+        return "Persona{" + "nombre=" + nombre + '}';
+    }
+    
+        
+}     host = 'localhost',
         user = 'postgres',
         password = 'xxxxxx',
         database = 'test bd'
