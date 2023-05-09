@@ -1,5 +1,26 @@
 En esta semana se trabajo cargando tareas de Javascript, Python y Java.
 Como nuestro equipo organizo las tareas completas de cada clase, nos organizamos mejor.
+//Robereto Perez Bertoli realizo 2 tareas:
+Clase 4.Python.
+import psycopg2
+
+try:
+    connection=psycopg2.connect(
+        host = 'localhost',
+        user = 'postgres',
+        password = 'xxxxxx',
+        database = 'test bd'
+    )
+    print('conexion exitosa')
+    cursor=connection.cursor()
+    cursor.execute("SELECT version()")
+    row = cursor.fetchone()
+    print(row)
+    cursor.execute("SELECT * FROM persona")
+except Exception as ex:
+    print(ex)
+//Clase 1 .Excepciones.Python
+
 
 //Tarea Asignada Andrea Llavel
  dominio del paquete ;
