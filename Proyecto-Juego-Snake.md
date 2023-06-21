@@ -1,5 +1,5 @@
 Trabajo de practica y de animacion:
-# Juego Snake en Python por Andrea Llavel
+# Juego Snake en Python
 import pygame as pg
 from random import randrange
 
